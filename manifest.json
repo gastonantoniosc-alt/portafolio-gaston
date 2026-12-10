@@ -1,0 +1,32 @@
+{
+  "name": "Portafolio - Gastón Sepúlveda",
+  "short_name": "Gastón Sepúlveda",
+  "version": "1.0.1",
+  "start_url": "/index.html",
+  "display": "standalone",
+  "background_color": "transparent",
+  "theme_color": "#007bff",
+  "description": "Portafolio de Gastón Sepúlveda, desarrollador web y diseñador UX/UI. Muestra de trabajos, proyectos y habilidades en desarrollo web y diseño.",
+  "id": "/?source=pwa",  
+  "orientation": "portrait",
+  "launch_handler": {
+    "client_mode": "auto"
+  },
+  "scope": "/",
+  "lang": "es-CL",
+  "dir": "ltr",
+  "icons": [
+    {
+      "src": "./diavolo512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {    
+      "src": "./diavolo192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"    
+    }
+  ]
+}
