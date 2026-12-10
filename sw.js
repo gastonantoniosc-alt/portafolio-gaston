@@ -1,15 +1,15 @@
 const CACHE_NAME = 'raksa-v2';
 const urlsToCache = [
   '/',
-  '/index.html',
-  '/estilo.css',
-  '/manifest.json',
-  '/sobremi.html',
-  '/estudios.html',
-  '/contacto.html',
+  './index.html',
+  './estilo.css',
+  './manifest.json',
+  './sobremi.html',
+  './estudios.html',
+  './contacto.html',
 
-  '/diavolo192.png',
-  '/diavolo512.png',
+  './diavolo192.png',
+  './diavolo512.png',
   
 ];
 
