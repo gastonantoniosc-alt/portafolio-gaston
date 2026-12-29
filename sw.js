@@ -1,4 +1,4 @@
-const CACHE_NAME = 'raksa-v2';
+const CACHE_NAME = 'portafolio-v4';
 const urlsToCache = [
   '/',
   './index.html',
